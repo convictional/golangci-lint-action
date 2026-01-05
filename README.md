@@ -1,3 +1,5 @@
+Update January 2026: This repository is now archived. 
+
 # golangci-lint-action
 
 [![Build Status](https://github.com/golangci/golangci-lint-action/workflows/build-and-test/badge.svg)](https://github.com/golangci/golangci-lint-action/actions)
